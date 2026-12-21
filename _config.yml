@@ -54,6 +54,15 @@ google_analytics: UA-111540567-4
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
 remote_theme: yaoyao-liu/minimal-light
 
+# Journal posts: markdown files in _posts/YYYY-MM-DD.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: journal
+      permalink: /journal/:year/:month/:day/
+
 # The following files will be removed from the generated website.
 exclude:
   - Gemfile

@@ -1,6 +1,6 @@
 ---
 layout: homepage
-last_updated: 2026-11-22
+last_updated: 2026-12-21
 ---
 
 <header class="profile">
