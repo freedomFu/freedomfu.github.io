@@ -1,13 +1,13 @@
 ---
 layout: journal
-title: Journal
+title: 认知边界扩展
 permalink: /journal/
-description: Daily notes and diary entries by Yanduo Fu.
+description: 认知边界扩展——付彦铎的日常思考与笔记。
 ---
 
 <header class="page-header">
-  <h1>Journal</h1>
-  <p>Daily notes and diary entries.</p>
+  <h1>认知边界扩展</h1>
+  <p>日常思考与笔记。</p>
 </header>
 
 {% if site.posts.size > 0 %}
@@ -24,5 +24,5 @@ description: Daily notes and diary entries by Yanduo Fu.
   {% endfor %}
 </ul>
 {% else %}
-<p class="journal-empty">No entries yet.</p>
+<p class="journal-empty">暂无内容。</p>
 {% endif %}

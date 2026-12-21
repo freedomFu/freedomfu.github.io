@@ -2,7 +2,7 @@
 <html lang="{{ site.lang | default: 'en-US' }}">
 <head>
   <meta charset="UTF-8">
-  <title>{% if page.collection == 'posts' %}{{ page.title | escape }} · Journal · {% else %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <title>{% if page.collection == 'posts' %}{{ page.title | escape }} · 认知边界扩展 · {% else %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -20,7 +20,7 @@
   <main id="top" tabindex="-1">
     <nav class="toc" aria-label="Sections">
       <a href="{{ '/' | relative_url }}">Home</a>
-      <a href="{{ '/journal/' | relative_url }}">Journal</a>
+      <a href="{{ '/journal/' | relative_url }}">认知边界扩展</a>
     </nav>
     <div id="content">
     {% if page.collection == 'posts' %}
@@ -32,9 +32,9 @@
         <div class="journal-body">
           {{ content }}
         </div>
-        <nav class="journal-pager" aria-label="Journal entries">
+        <nav class="journal-pager" aria-label="文章导航">
           {% if page.previous %}<a rel="prev" href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-          <a href="{{ '/journal/' | relative_url }}">All entries</a>
+          <a href="{{ '/journal/' | relative_url }}">全部文章</a>
           {% if page.next %}<a rel="next" href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% else %}<span></span>{% endif %}
         </nav>
       </article>
@@ -45,9 +45,9 @@
     <footer>
       <p>Yanduo Fu · Nankai University · Tianjin, China</p>
       {% if page.collection == 'posts' %}
-      <p class="last-updated">Published: <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+      <p class="last-updated">发布于：<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y 年 %-m 月 %-d 日' }}</time></p>
       {% elsif site.posts.size > 0 %}
-      <p class="last-updated">Latest entry: <time datetime="{{ site.posts.first.date | date: '%Y-%m-%d' }}">{{ site.posts.first.date | date: '%B %-d, %Y' }}</time></p>
+      <p class="last-updated">最近更新：<time datetime="{{ site.posts.first.date | date: '%Y-%m-%d' }}">{{ site.posts.first.date | date: '%Y 年 %-m 月 %-d 日' }}</time></p>
       {% endif %}
     </footer>
   </main>
