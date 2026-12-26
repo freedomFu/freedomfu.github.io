@@ -1,21 +1,24 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="{{ page.lang | default: 'zh-CN' }}">
 <head>
   <meta charset="UTF-8">
-  <title>{% if page.collection == 'posts' %}{{ page.title | escape }} · 认知边界扩展 · {% else %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  {% assign heading = page.question | default: page.title %}
+  {% assign description = page.description | default: page.question | default: site.description %}
+  <title>{{ heading | escape }} · {% if page.question %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="description" content="{{ description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.collection == 'posts' %}{{ page.title | escape }}{% else %}{{ page.title | escape }}{% endif %}">
-  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:title" content="{{ heading | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="twitter:card" content="summary">
   <meta name="theme-color" content="#f1f6ef">
   <link rel="icon" href="{{ site.favicon | relative_url }}" type="image/png">
   <link rel="stylesheet" href="{{ '/assets/css/style-no-dark-mode.css' | relative_url }}">
+{% include math.html %}
 </head>
-<body>
+<body class="journal">
   <a class="skip-link" href="#content">Skip to content</a>
   <main id="top" tabindex="-1">
     <nav class="toc" aria-label="Sections">
@@ -26,8 +29,15 @@
     {% if page.collection == 'posts' %}
       <article class="journal-entry">
         <header class="journal-entry-header">
-          <h1>{{ page.title }}</h1>
-          <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+          <div class="journal-meta">
+            {% if page.question %}{{ page.title | escape }}{% endif %}
+            <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time>
+          </div>
+          <h1{% if page.question %} id="{{ page.question | remove: '，' | slugify }}"{% endif %}>{{ heading | escape }}</h1>
+          <div class="journal-meta">
+            {% if page.concept %}<strong>{{ page.concept | escape }}</strong>{% endif %}
+            {% include journal-topics.html tags=page.tags %}
+          </div>
         </header>
         <div class="journal-body">
           {{ content }}

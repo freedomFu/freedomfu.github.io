@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /journal/search.json
+---
+{
+{% for post in site.posts %}
+  {{ post.url | relative_url | jsonify }}: {{ post.content | strip_html | normalize_whitespace | jsonify }}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+}

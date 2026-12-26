@@ -1,0 +1,5 @@
+{% unless page.math == false %}
+{% if page.math or content contains '\(' or content contains '\[' %}
+  <script id="MathJax-script" defer src="{{ '/assets/vendor/mathjax-3.2.2/es5/tex-svg.js' | relative_url }}"></script>
+{% endif %}
+{% endunless %}

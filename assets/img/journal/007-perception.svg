@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="396" viewBox="0 0 560 396" role="img" aria-labelledby="title desc">
+  <title id="title">感觉证据与已有知识如何形成听觉体验</title>
+  <desc id="desc">耳朵接收到的声音与语言知识、语境和过去经验一起参与整合，形成当前的听觉体验。新的感觉证据反馈至整合过程。</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#487458"/>
+    </marker>
+  </defs>
+  <g fill="#fafcf9" stroke="#87a78c" stroke-width="1.5">
+    <rect x="5" y="6" width="262" height="83" rx="10"/>
+    <rect x="293" y="6" width="262" height="83" rx="10"/>
+    <rect x="105" y="137" width="350" height="60" rx="10" fill="#286343" stroke="#286343"/>
+    <rect x="105" y="234" width="350" height="60" rx="10" fill="#e2efdd"/>
+    <rect x="105" y="331" width="350" height="60" rx="10"/>
+  </g>
+  <g fill="none" stroke="#487458" stroke-width="2.6" marker-end="url(#tip)">
+    <path d="M136 90 V101 Q136 111 146 111 H188 Q198 111 198 121 V135"/>
+    <path d="M424 90 V101 Q424 111 414 111 H372 Q362 111 362 121 V135"/>
+    <path d="M280 198 V232"/>
+    <path d="M280 295 V329"/>
+    <path d="M456 361 H498 Q515 361 515 344 V184 Q515 167 498 167 H458"/>
+  </g>
+  <g font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="24" text-anchor="middle" fill="#25352c">
+    <text x="136" y="56">耳朵接收到的声音</text>
+    <text x="424" y="40">语言知识、语境<tspan x="424" dy="31">与过去经验</tspan></text>
+    <text x="280" y="176" fill="white" font-weight="bold">整合感觉证据与已有知识</text>
+    <text x="280" y="273">形成当前的听觉体验</text>
+    <text x="280" y="370">新的感觉证据</text>
+  </g>
+</svg>
