@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="374" viewBox="0 0 540 374" role="img" aria-labelledby="title desc">
+  <title id="title">综合校订本的两个来源</title>
+  <desc id="desc">早期手稿分为甲本和乙本，甲本传为丙本，乙本传为丁本。综合校订本的前半部分采用甲本，后半部分采用乙本。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#476b55"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#476b55" stroke-width="2.8" marker-end="url(#arrow)">
+    <path id="edge-OA" d="M270 70 V82 Q270 90 262 90 H75 Q67 90 67 98 V122"/>
+    <path id="edge-OB" d="M270 70 V82 Q270 90 278 90 H465 Q473 90 473 98 V122"/>
+    <path id="edge-AC" d="M67 190 V302"/>
+    <path id="edge-BD" d="M473 190 V302"/>
+    <path id="edge-AE" d="M126 157 H198 Q210 157 210 169 V302"/>
+    <path id="edge-BE" d="M414 157 H342 Q330 157 330 169 V302"/>
+  </g>
+  <g font-family="'Microsoft YaHei','PingFang SC',sans-serif" text-anchor="middle" fill="#25352c">
+    <g id="node-O"><rect x="169" y="5" width="202" height="64" rx="10" stroke="#286343" fill="#286343" stroke-width="2"/>
+      <text x="270" y="46" fill="#fff" font-size="26" font-weight="600">早期手稿</text>
+    </g>
+    <g id="node-A"><rect x="9" y="125" width="116" height="64" rx="10" stroke="#87a78c" fill="#fafcf9" stroke-width="2"/>
+      <text x="67" y="166" fill="#25352c" font-size="26" font-weight="400">甲本</text>
+    </g>
+    <g id="node-B"><rect x="415" y="125" width="116" height="64" rx="10" stroke="#87a78c" fill="#fafcf9" stroke-width="2"/>
+      <text x="473" y="166" fill="#25352c" font-size="26" font-weight="400">乙本</text>
+    </g>
+    <g id="node-C"><rect x="9" y="305" width="116" height="64" rx="10" stroke="#87a78c" fill="#fafcf9" stroke-width="2"/>
+      <text x="67" y="346" fill="#25352c" font-size="26" font-weight="400">丙本</text>
+    </g>
+    <g id="node-D"><rect x="415" y="305" width="116" height="64" rx="10" stroke="#87a78c" fill="#fafcf9" stroke-width="2"/>
+      <text x="473" y="346" fill="#25352c" font-size="26" font-weight="400">丁本</text>
+    </g>
+    <g id="node-E"><rect x="170" y="305" width="200" height="64" rx="10" stroke="#bc9654" fill="#fcebd1" stroke-width="2"/>
+      <text x="270" y="346" fill="#25352c" font-size="26" font-weight="600">综合校订本</text>
+    </g>
+    <g id="label-AE" font-size="23">
+      <rect x="156" y="202" width="108" height="74" rx="8" fill="#f1f6ef"/>
+      <text x="210" y="232">采用</text>
+      <text x="210" y="262" font-weight="600">前半部分</text>
+    </g>
+    <g id="label-BE" font-size="23">
+      <rect x="276" y="202" width="108" height="74" rx="8" fill="#f1f6ef"/>
+      <text x="330" y="232">采用</text>
+      <text x="330" y="262" font-weight="600">后半部分</text>
+    </g>
+  </g>
+</svg>
